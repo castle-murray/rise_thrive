@@ -35,7 +35,7 @@ export default function ProgramsPage() {
               <p className="eyebrow text-gold-deep">0{i + 1}</p>
               <h2 className="font-display mt-3 text-3xl text-emerald">{p.title}</h2>
               <div className="mt-3 h-px w-16 bg-gold" />
-              <p className="mt-4 text-lg text-ink/80 leading-relaxed">{p.body}</p>
+              <p className="mt-4 text-lg text-ink/80 leading-relaxed">{"programsBody" in p ? p.programsBody : p.body}</p>
             </Reveal>
           </Section>
         </section>

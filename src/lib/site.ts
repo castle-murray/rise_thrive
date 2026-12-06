@@ -141,6 +141,8 @@ export const programs = [
     title: "Residential care",
     image: "/images/residential-care-o5n54.webp",
     body: "A live-in, family-style home for youth ages 10–17. A bedroom of their own, a shared table, and 24-hour care.",
+    programsBody:
+      "At Rise & Thrive Support Services, we provide a family-style home where youth ages 10–17 receive compassionate, around-the-clock care in a safe and nurturing environment. From private bedrooms and shared family experiences to individualized care plans and professional support, every aspect of our program is designed to help children feel valued, build resilience, and thrive emotionally, socially, and academically.",
   },
   {
     slug: "daily",
