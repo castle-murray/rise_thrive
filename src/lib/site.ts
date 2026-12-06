@@ -35,10 +35,6 @@ export const faqs = [
     a: "Eligibility is determined through an assessment process that considers the youth’s needs, diagnosis, level of care required, and available funding source.",
   },
   {
-    q: "Who do you serve?",
-    a: "Youth ages 10–17 who need a safe, structured residential home — including young people facing housing instability, family crisis, or a need for 24-hour support. Exact eligibility will match Virginia licensing and referral partners.",
-  },
-  {
     q: "Is this a shelter or a group home?",
     a: "Rise & Thrive is a residential group home: a live-in, family-style setting. Shelter is what a home provides. We are not a drop-in or overnight-only program.",
   },
