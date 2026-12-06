@@ -82,7 +82,7 @@ export const vision =
   "A home in Portsmouth where every young person is safe enough to grow — and believed in enough to thrive.";
 
 export const overview =
-  "Rise & Thrive Support Services, LLC is a nurturing residential group home for youth ages 10–17. We provide a safe place where young people can grow, heal, and build confidence. Our home is built on structure, compassion, and genuine care — giving youth the stability they need to rise above challenges and thrive in their future. We are committed to a warm, welcoming environment that supports emotional well-being, personal development, and positive life skills. Our approach centers on respect, safety, and empowerment. We partner with families, agencies, and professionals who share our passion for helping young people succeed.";
+  "At Rise & Thrive Support Services, LLC, we believe every child deserves a safe place to heal, grow, and thrive. Our residential group home for youth ages 10–17 provides a structured, compassionate environment where young people with emotional, behavioral, and mental health needs can build confidence, develop essential life skills, and achieve personal growth. Through individualized support, respect, and empowerment, we help youth navigate challenges while preparing for a brighter future. We proudly serve youth eligible for CSA funding, Medicaid Waiver services, and private pay arrangements, working closely with families, agencies, and community partners to ensure every child receives the care and support they deserve.";
 
 export const values = [
   {
