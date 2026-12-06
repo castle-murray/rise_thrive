@@ -18,7 +18,7 @@ export default function ProgramsPage() {
       <PageHero
         eyebrow="Programs & services"
         title="Trauma-informed care. Positive youth development. Individualized support."
-        lede="Daily programming includes emotional support, academic encouragement, healthy social interaction, and skill-building for the long term."
+        lede="Our therapeutic group home provides a safe, structured, and clinically supported environment for children and adolescents with emotional and behavioral health needs. Through daily emotional support, academic encouragement, healthy social interaction, and life-skills development, we promote stability, strengthen coping skills, and foster positive growth and long-term success."
         image="/images/programs-hero-fj3z8.webp"
         imageAlt="A mentor and four youth working together around a classroom table"
       />
