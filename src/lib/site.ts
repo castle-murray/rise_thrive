@@ -20,6 +20,22 @@ export const nav = [
 export const faqs = [
   {
     q: "Who do you serve?",
+    a: "We serve youth ages 10–17 who need a safe, structured, and supportive residential environment to promote emotional growth, stability, and personal development.",
+  },
+  {
+    q: "What types of youth are eligible for services?",
+    a: "We serve youth with mental health diagnoses, including emotional and behavioral disorders, who would benefit from a therapeutic and family-style residential setting.",
+  },
+  {
+    q: "What funding options do you accept?",
+    a: "We accept placement referrals funded through CSA (Children’s Services Act), Medicaid Waiver programs, and Private Pay arrangements. Please contact us to discuss eligibility and placement options.",
+  },
+  {
+    q: "How does a young person qualify for placement?",
+    a: "Eligibility is determined through an assessment process that considers the youth’s needs, diagnosis, level of care required, and available funding source.",
+  },
+  {
+    q: "Who do you serve?",
     a: "Youth ages 10–17 who need a safe, structured residential home — including young people facing housing instability, family crisis, or a need for 24-hour support. Exact eligibility will match Virginia licensing and referral partners.",
   },
   {
