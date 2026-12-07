@@ -22,8 +22,8 @@ export default function FaqPage() {
       />
       <Section className="max-w-3xl">
         <div className="divide-y divide-gold/30">
-          {faqs.map((f) => (
-            <details key={f.q} className="group py-5">
+          {faqs.map((f, i) => (
+            <details key={`faq-${i}`} className="group py-5">
               <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-display text-xl text-emerald">
                 {f.q}
                 <span className="text-gold text-2xl leading-none transition-transform group-open:rotate-45">
