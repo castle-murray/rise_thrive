@@ -68,8 +68,8 @@ export default function Home() {
             <p className="eyebrow text-gold-deep">Life in the house</p>
             <h2 className="font-display mt-3 text-3xl sm:text-4xl text-emerald">
               Skills they practice here.
-            </h2>
-            <p className="mt-4 max-w-2xl text-ink/75 leading-relaxed">
+          </h2>
+          <p className="mt-4 max-w-2xl text-ink/75 leading-relaxed">
               School mornings and shared dinners are the frame. Inside it, youth rehearse the ordinary
               work of growing up — one chore, one homework hour, one ask-for-help at a time.
             </p>
@@ -129,15 +129,27 @@ export default function Home() {
       </section>
 
       <Section>
-        <div className="flex items-end justify-between gap-4">
-          <Reveal>
-            <p className="eyebrow text-gold-deep">Our people</p>
-            <h2 className="font-display mt-3 text-3xl text-emerald">The team around them.</h2>
-          </Reveal>
-          <Link href="/staff" className="hidden sm:inline text-sm text-gold-deep hover:underline tracking-[0.12em] uppercase">
+        <Reveal>
+          <p className="eyebrow text-gold-deep">Our people</p>
+          <h2 className="font-display mt-3 text-3xl sm:text-4xl text-emerald">
+            Meet the People Behind Our Mission
+          </h2>
+          <p className="mt-4 max-w-2xl text-ink/80 leading-relaxed">
+            Our team is made up of compassionate leaders, advocates, and professionals who are
+            committed to empowering youth and strengthening families. Visit our{" "}
+            <Link href="/staff" className="text-gold-deep underline underline-offset-4 hover:text-emerald">
+              Our People
+            </Link>{" "}
+            page to learn more about the individuals who make Rise and Thrive Support Services a
+            place of growth, support, and opportunity.
+          </p>
+          <Link
+            href="/staff"
+            className="mt-5 inline-block text-sm text-gold-deep hover:underline tracking-[0.12em] uppercase"
+          >
             Meet the team →
           </Link>
-        </div>
+        </Reveal>
         <Stagger className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
           {staff.map((s) => (
             <StaggerItem key={s.name}>
@@ -157,10 +169,43 @@ export default function Home() {
             </StaggerItem>
           ))}
         </Stagger>
-        <Link href="/staff" className="sm:hidden inline-block mt-6 text-sm text-gold-deep">
-          Meet the team →
-        </Link>
       </Section>
+
+      <section id="careers" className="scroll-mt-24 bg-champagne">
+        <Section className="grid lg:grid-cols-2 gap-12 items-center">
+          <Reveal>
+            <p className="eyebrow text-gold-deep">Careers</p>
+            <h2 className="font-display mt-3 text-3xl sm:text-4xl text-emerald">
+              Build Futures. Change Lives. Grow With Us.
+            </h2>
+            <div className="mt-5 h-px w-24 bg-gold" />
+            <p className="mt-5 text-lg text-ink/80 leading-relaxed">
+              At Rise &amp; Thrive Support Services, LLC, every role has the power to make a lasting
+              impact. Join a team of dedicated professionals committed to empowering youth,
+              strengthening families, and fostering opportunities for growth and success.
+            </p>
+            <p className="mt-4 text-lg text-ink/80 leading-relaxed">
+              Explore meaningful career opportunities and become part of an organization built on
+              excellence, compassion, integrity, and community.
+            </p>
+            <Button
+              href="mailto:jobs@riseandthrivegh.info"
+              className="mt-8 h-auto min-h-12 max-w-full py-3 text-center leading-snug"
+            >
+              Submit Position Inquiries &amp; R&eacute;sum&eacute;s
+            </Button>
+          </Reveal>
+          <Reveal delay={0.08} className="relative aspect-[1149/752] overflow-hidden">
+            <Image
+              src="/careers/rise-thrive-team-c1inf.webp"
+              alt="Rise and Thrive Support Services team members in branded polos in front of a home"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
+            />
+          </Reveal>
+        </Section>
+      </section>
     </>
   );
 }
